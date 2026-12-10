@@ -1,0 +1,114 @@
+{
+  "Inter": [
+    {
+      "file": "Inter-Light.ttf",
+      "weight": 300,
+      "assName": "Inter Light",
+      "assBold": false,
+      "upm": 2048,
+      "winAscent": 1984,
+      "winDescent": 494
+    },
+    {
+      "file": "Inter-Regular.ttf",
+      "weight": 400,
+      "assName": "Inter",
+      "assBold": false,
+      "upm": 2048,
+      "winAscent": 1984,
+      "winDescent": 494
+    },
+    {
+      "file": "Inter-Medium.ttf",
+      "weight": 500,
+      "assName": "Inter Medium",
+      "assBold": false,
+      "upm": 2048,
+      "winAscent": 1984,
+      "winDescent": 494
+    },
+    {
+      "file": "Inter-SemiBold.ttf",
+      "weight": 600,
+      "assName": "Inter SemiBold",
+      "assBold": false,
+      "upm": 2048,
+      "winAscent": 1984,
+      "winDescent": 494
+    },
+    {
+      "file": "Inter-Bold.ttf",
+      "weight": 700,
+      "assName": "Inter",
+      "assBold": true,
+      "upm": 2048,
+      "winAscent": 1984,
+      "winDescent": 494
+    },
+    {
+      "file": "Inter-ExtraBold.ttf",
+      "weight": 800,
+      "assName": "Inter ExtraBold",
+      "assBold": false,
+      "upm": 2048,
+      "winAscent": 1984,
+      "winDescent": 494
+    },
+    {
+      "file": "Inter-Black.ttf",
+      "weight": 900,
+      "assName": "Inter Black",
+      "assBold": false,
+      "upm": 2048,
+      "winAscent": 1984,
+      "winDescent": 494
+    }
+  ],
+  "JetBrains Mono": [
+    {
+      "file": "JetBrainsMono-Regular.ttf",
+      "weight": 400,
+      "assName": "JetBrains Mono",
+      "assBold": false,
+      "upm": 1000,
+      "winAscent": 1020,
+      "winDescent": 300
+    },
+    {
+      "file": "JetBrainsMono-Medium.ttf",
+      "weight": 500,
+      "assName": "JetBrains Mono Medium",
+      "assBold": false,
+      "upm": 1000,
+      "winAscent": 1020,
+      "winDescent": 300
+    },
+    {
+      "file": "JetBrainsMono-SemiBold.ttf",
+      "weight": 600,
+      "assName": "JetBrains Mono SemiBold",
+      "assBold": false,
+      "upm": 1000,
+      "winAscent": 1020,
+      "winDescent": 300
+    },
+    {
+      "file": "JetBrainsMono-Bold.ttf",
+      "weight": 700,
+      "assName": "JetBrains Mono",
+      "assBold": true,
+      "upm": 1000,
+      "winAscent": 1020,
+      "winDescent": 300
+    },
+    {
+      "file": "JetBrainsMono-ExtraBold.ttf",
+      "weight": 800,
+      "assName": "JetBrains Mono ExtraBold",
+      "assBold": false,
+      "upm": 1000,
+      "winAscent": 1020,
+      "winDescent": 300
+    }
+  ]
+}

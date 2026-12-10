@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "id": "prj_fixture",
+  "title": "Fixture",
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z",
+  "settings": {
+    "width": 1920,
+    "height": 1080,
+    "fps": {
+      "num": 60,
+      "den": 1
+    },
+    "sampleRate": 48000,
+    "aspect": "16:9"
+  },
+  "tracks": [
+    {
+      "id": "trk_0",
+      "kind": "video",
+      "name": "V3",
+      "muted": false,
+      "solo": false,
+      "locked": false,
+      "gainDb": 0
+    },
+    {
+      "id": "trk_1",
+      "kind": "video",
+      "name": "V2",
+      "muted": false,
+      "solo": false,
+      "locked": false,
+      "gainDb": 0
+    },
+    {
+      "id": "trk_2",
+      "kind": "video",
+      "name": "V1",
+      "muted": false,
+      "solo": false,
+      "locked": false,
+      "gainDb": 0
+    },
+    {
+      "id": "trk_3",
+      "kind": "audio",
+      "name": "A1",
+      "muted": false,
+      "solo": false,
+      "locked": false,
+      "gainDb": 0
+    },
+    {
+      "id": "trk_4",
+      "kind": "audio",
+      "name": "A2",
+      "muted": false,
+      "solo": false,
+      "locked": false,
+      "gainDb": 0
+    },
+    {
+      "id": "trk_5",
+      "kind": "audio",
+      "name": "A3",
+      "muted": false,
+      "solo": false,
+      "locked": false,
+      "gainDb": 0
+    }
+  ],
+  "clips": {
+    "clp_text": {
+      "id": "clp_text",
+      "type": "text",
+      "trackId": "trk_0",
+      "name": "Pop Overshoot",
+      "start": 30,
+      "duration": 180,
+      "text": "POP",
+      "style": {
+        "fontFamily": "Inter",
+        "fontWeight": 800,
+        "fontSize": 96,
+        "fill": "#FAFAFA",
+        "strokeEnabled": false,
+        "stroke": "#09090B",
+        "strokeWidth": 4,
+        "backgroundEnabled": false,
+        "background": "#09090B",
+        "align": "center",
+        "letterSpacing": 0
+      },
+      "preset": "popOvershoot",
+      "animIn": 11,
+      "animOut": 7,
+      "transform": {
+        "x": 0.5,
+        "y": 0.5,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "keyframes": [
+        {
+          "id": "kf_1",
+          "frame": 0,
+          "property": "scale",
+          "value": 0.6,
+          "easing": {
+            "type": "cubicBezier",
+            "x1": 0.34,
+            "y1": 1.56,
+            "x2": 0.64,
+            "y2": 1
+          }
+        },
+        {
+          "id": "kf_2",
+          "frame": 11,
+          "property": "scale",
+          "value": 1,
+          "easing": {
+            "type": "hold"
+          }
+        },
+        {
+          "id": "kf_3",
+          "frame": 12,
+          "property": "opacity",
+          "value": 1,
+          "easing": {
+            "type": "steps",
+            "count": 3
+          }
+        },
+        {
+          "id": "kf_4",
+          "frame": 20,
+          "property": "x",
+          "value": 0.5,
+          "easing": {
+            "type": "linear"
+          }
+        }
+      ]
+    },
+    "clp_video": {
+      "id": "clp_video",
+      "type": "media",
+      "trackId": "trk_2",
+      "assetId": "ast_video",
+      "name": "clip.mp4",
+      "start": 0,
+      "duration": 600,
+      "sourceIn": 0,
+      "speed": 1,
+      "volumeDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "transform": {
+        "x": 0.5,
+        "y": 0.5,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 1
+      },
+      "effects": {
+        "exposure": 0.5,
+        "contrast": 1.2,
+        "saturation": 0.8,
+        "vignette": 0.3,
+        "crop": {
+          "left": 0.1,
+          "top": 0,
+          "right": 0.05,
+          "bottom": 0.02
+        }
+      },
+      "transitionIn": {
+        "kind": "dipBlack",
+        "duration": 30
+      },
+      "audioMuted": true
+    },
+    "clp_music": {
+      "id": "clp_music",
+      "type": "media",
+      "trackId": "trk_3",
+      "assetId": "ast_music",
+      "name": "track.mp3",
+      "start": 0,
+      "duration": 900,
+      "sourceIn": 0,
+      "speed": 1,
+      "volumeDb": -12,
+      "fadeIn": 0,
+      "fadeOut": 60,
+      "transform": {
+        "x": 0.5,
+        "y": 0.5,
+        "scale": 1,
+        "rotation": 0,
+        "opacity": 1
+      }
+    }
+  },
+  "assets": {
+    "ast_video": {
+      "id": "ast_video",
+      "kind": "video",
+      "name": "clip.mp4",
+      "path": "C:\\Footage\\clip.mp4",
+      "proxyStatus": "ready",
+      "proxyPath": "C:\\cache\\proxies\\ast_video.mp4",
+      "waveformPath": "C:\\cache\\waveforms\\ast_video.peaks",
+      "thumbnailPath": "C:\\cache\\thumbnails\\ast_video.jpg",
+      "probe": {
+        "durationSec": 12.5,
+        "width": 3840,
+        "height": 2160,
+        "fps": {
+          "num": 60000,
+          "den": 1001
+        },
+        "videoCodec": "hevc",
+        "audioCodec": "aac",
+        "sampleRate": 48000,
+        "channels": 2,
+        "bitRate": 80000000
+      }
+    },
+    "ast_music": {
+      "id": "ast_music",
+      "kind": "audio",
+      "name": "track.mp3",
+      "path": "C:\\cache\\audio\\track.mp3",
+      "proxyStatus": "none",
+      "probe": {
+        "durationSec": 15
+      },
+      "license": {
+        "provider": "freesound",
+        "sourceId": "123456",
+        "sourceUrl": "https://freesound.org/s/123456/",
+        "title": "Whoosh",
+        "creator": "someone",
+        "creatorUrl": "https://freesound.org/people/someone/",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attributionRequired": false,
+        "attribution": "Whoosh by someone",
+        "platform": "freesound",
+        "retrievedAt": "2026-01-01T00:00:00.000Z",
+        "fileSha256": "00"
+      }
+    }
+  },
+  "markers": [
+    {
+      "id": "mrk_1",
+      "frame": 120,
+      "label": "drop",
+      "color": "#DC2626"
+    }
+  ]
+}
